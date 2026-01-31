@@ -1,0 +1,29 @@
+{
+  "id": "kimi-video",
+  "version": "0.2.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiKey": {
+        "type": "string",
+        "description": "Kimi API Key (optional, defaults to KIMI_API_KEY or MOONSHOT_API_KEY env var)"
+      },
+      "model": {
+        "type": "string",
+        "description": "Model to use for video analysis (k2p5 for kimi-coding, kimi-k2.5 for moonshot)",
+        "default": "k2p5"
+      },
+      "baseUrl": {
+        "type": "string",
+        "description": "Base URL for Kimi API (kimi-coding: https://api.kimi.com/coding, moonshot: https://api.moonshot.cn/v1)",
+        "default": "https://api.kimi.com/coding"
+      }
+    }
+  },
+  "uiHints": {
+    "apiKey": { "label": "API Key", "sensitive": true },
+    "model": { "label": "Model" },
+    "baseUrl": { "label": "Base URL" }
+  }
+}

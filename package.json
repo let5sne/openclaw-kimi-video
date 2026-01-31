@@ -1,0 +1,25 @@
+{
+  "name": "@let5sne/kimi-video",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "OpenClaw plugin for video analysis using Kimi K2.5 API (supports kimi-coding and moonshot)",
+  "license": "MIT",
+  "files": [
+    "index.ts",
+    "src",
+    "openclaw.plugin.json"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "openclaw": "^2026.1.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.0"
+  }
+}
